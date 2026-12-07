@@ -164,6 +164,151 @@ article.card-jogo p {
     color: #4c3b80;
 }
 
+section.secao-generos {
+    padding: 25px 50px;
+    background-color: #ffffff;
+}
+
+section.secao-generos h3 {
+    font-size: 14px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+    color: #31235a;
+}
+
+.botoes-genero {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.btn-genero {
+    width: 155px;
+    padding: 12px;
+    background-color: #4c3b80;
+    color: #ffffff;
+    border: none;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-size: 11px;
+    font-weight: 700;
+    border-radius: 6px;
+    text-align: center;
+    transition: all 0.2s ease;
+}
+
+.btn-genero:hover {
+    background-color: #c1aae6;
+    color: #31235a;
+    transform: translateY(-2px);
+}
+
+.btn-genero:active {
+    transform: scale(0.95);
+}
+
+section.secao-newsletter {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding: 25px 50px;
+    background-color: #31235a;
+    margin: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.newsletter-texto {
+    flex: 1;
+}
+
+.newsletter-texto h3 {
+    font-size: 15px;
+    max-width: 250px;
+    letter-spacing: 0.5px;
+    line-height: 1.5;
+    color: #ffffff;
+}
+
+form.form-novidades {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.campos-grupo {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+}
+
+.campos-grupo label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #ffffff;
+    font-size: 13px;
+}
+
+form.form-novidades input {
+    padding: 10px 12px;
+    border: 1px solid rgba(255,255,255,0.15);
+    background-color: rgba(255,255,255,0.12);
+    border-radius: 6px;
+    width: 320px;
+    font-size: 13px;
+    color: #ffffff;
+    transition: all 0.3s;
+}
+
+form.form-novidades input:focus {
+    background-color: rgba(255,255,255,0.2);
+    outline: none;
+    border-color: #c1aae6;
+}
+
+form.form-novidades .btn-enviar {
+    padding: 13px 30px;
+    background-color: #c1aae6;
+    color: #31235a;
+    border: none;
+    border-radius: 6px;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+form.form-novidades .btn-enviar:hover {
+    background-color: #ffffff;
+    transform: translateY(-2px);
+}
+
+form.form-novidades:valid .btn-enviar:active {
+    background-color: #2e7d32 !important;
+    color: white !important;
+}
+
+form.form-novidades:valid:focus-within .btn-enviar:focus {
+    background-color: #2e7d32 !important;
+    color: white !important;
+}
+
+form.form-novidades:valid:focus-within .btn-enviar:focus .texto-botao {
+    font-size: 0;
+}
+
+form.form-novidades:valid:focus-within .btn-enviar:focus::after {
+    content: "ENVIADO!";
+    font-size: 12px;
+    font-weight: bold;
+    color: white;
+}
+
 footer.rodape {
     display: flex;
     justify-content: space-between;
