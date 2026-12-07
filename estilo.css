@@ -1,0 +1,201 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f4f9;
+}
+
+header.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #31235a;
+    border-bottom: 3px solid #c1aae6;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+header.cabecalho .logo {
+    font-weight: bold;
+    font-size: 20px;
+    letter-spacing: 1px;
+    color: #ffffff;
+}
+
+nav.menu-navegacao ul {
+    list-style: none;
+    display: flex;
+}
+
+nav.menu-navegacao li {
+    margin-left: 20px;
+}
+
+nav.menu-navegacao a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 13px;
+    padding: 8px 16px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+nav.menu-navegacao a:hover {
+    background-color: #c1aae6;
+    color: #31235a;
+}
+
+section.banner-principal {
+    text-align: center;
+    padding: 40px 50px;
+    margin-bottom: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+section.banner-principal img {
+    width: 45%;
+    height: 160px;
+    object-fit: cover;
+    object-position: center 35%;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+section.banner-principal h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #333;
+    font-weight: 500;
+}
+
+section.banner-principal .botao-explorar {
+    padding: 12px 30px;
+    background-color: #4c3b80;
+    color: #ffffff;
+    border: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    border-radius: 25px;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 10px rgba(76, 59, 128, 0.3);
+}
+
+section.banner-principal .botao-explorar:hover {
+    background-color: #c1aae6;
+    color: #31235a;
+    transform: translateY(-2px);
+}
+
+section.banner-principal .botao-explorar:active {
+    transform: scale(0.95);
+}
+
+section.destaques {
+    padding: 20px 50px 30px;
+}
+
+section.destaques h3 {
+    font-size: 14px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+    color: #222;
+}
+
+.grid-jogos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card-jogo-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+article.card-jogo {
+    background-color: #ffffff;
+    padding: 12px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.03);
+    transition: all 0.3s ease;
+    border: 1px solid #eef0f5;
+}
+
+article.card-jogo img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.card-jogo-link:hover article.card-jogo {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 20px rgba(49, 35, 90, 0.15);
+    border-color: #c1aae6;
+}
+
+article.card-jogo h4 {
+    font-size: 16px;
+    color: #111;
+    margin-bottom: 4px;
+}
+
+article.card-jogo p {
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 12px;
+}
+
+.card-jogo span {
+    font-size: 13px;
+    color: #4c3b80;
+}
+
+footer.rodape {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #1f143d;
+    font-size: 13px;
+    width: 100%;
+}
+
+footer.rodape .sociais {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+footer.rodape .sociais span {
+    font-weight: 600;
+    color: #c1aae6;
+}
+
+footer.rodape .sociais a {
+    color: #c1aae6;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+footer.rodape .sociais a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+footer.rodape .copyright {
+    color: #c1aae6;
+}
